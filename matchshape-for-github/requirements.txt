@@ -1,0 +1,11 @@
+# Core libraries (all free and open source)
+numpy>=1.24            # fast maths on arrays of numbers
+opencv-python>=4.8     # reading video, drawing, homography, colour clustering (not "headless": we need windows for clicking)
+
+# Player detection. YOLOv8 "nano" model (AGPL-3.0 licence).
+# NOTE: this also installs PyTorch, a large download (~1 GB). If you can't install it,
+# run analyze.py with "--detector hog", which only needs OpenCV (but is much less accurate).
+ultralytics>=8.1
+
+# Testing
+pytest>=7.4
